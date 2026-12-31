@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ADAS Unscripted</title>
+<link rel="canonical" href="https://adasunscripted.com/">
+<meta property="og:title" content="ADAS Unscripted"><meta property="og:description" content="Where the industry comes to think out loud. Weekly articles on the business of ADAS repair.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://adasunscripted.com/"><meta property="og:image" content="https://adasunscripted.com/share.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Weekly articles and audio on the forces reshaping the business of ADAS repair.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..115,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171211);--ink:light-dark(#1a1210,#f7efec);--mute:light-dark(#65544f,#c2b0aa);--line:light-dark(#dccfca,#463733);--red:#c4200e;--link:light-dark(#b81c0b,#ff9d8c);--ice:light-dark(#c9e9f3,#173944)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:800;font-stretch:112%;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,44px)}h3{font-size:21px;line-height:1.2;font-weight:700}
+p{max-width:64ch}a{color:inherit}small,.s{font-size:14.5px;color:var(--mute)}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}.in{max-width:1200px;margin:auto;display:grid;gap:28px}
+.two{display:grid;gap:28px 56px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.st{display:grid;gap:14px;align-content:start;justify-items:start}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid currentColor;border-radius:4px;background:none;color:inherit;font:700 16px Archivo,sans-serif;text-decoration:none;cursor:pointer}
+.btn.f{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--red);color:#fff;padding:0 max(5vw,16px)}
+nav{max-width:1200px;margin:auto;display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;padding:12px 0}
+nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+nav a:first-child{margin-right:auto;font-size:21px;font-weight:800;font-stretch:112%;letter-spacing:-.02em}
+.hero{background:var(--red);color:#fff;overflow:hidden}
+.hg{max-width:1200px;margin:auto;padding:clamp(20px,4vw,52px) 0 0;display:grid;gap:24px}
+.hg h1{font-size:clamp(36px,5.6vw,52px);max-width:17ch}.hg p{font-size:18px;max-width:52ch}
+.hw{display:grid;gap:16px 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:end;padding:0 max(5vw,16px)}
+.scan{display:flex;flex-direction:column;justify-content:flex-end}.info{padding:0 20px 10px max(5vw,16px);min-height:120px;display:grid;gap:2px;align-content:end}.info h2{font-size:17px;letter-spacing:-.01em}.hero .info p{font-size:14.5px;line-height:1.4;max-width:58ch}.hero .info .tap{font-size:13px;opacity:.85}.hs .halo{transform-box:fill-box;transform-origin:center;animation:hp 2.6s ease-in-out infinite}@keyframes hp{50%{transform:scale(1.35)}}.car{touch-action:manipulation;cursor:pointer}.hs{outline:none}.hs .d{fill:#c9e9f3;stroke:#1a1210;stroke-width:2.5}.hs .halo{fill:#c9e9f3;opacity:.35}.hs:hover .halo,.hs:focus-visible .halo{opacity:.8}.hs[aria-pressed=true] .d{fill:#fff;stroke:#1a1210}.hs[aria-pressed=true] .halo{fill:#1a1210;opacity:1;stroke:#fff;stroke-width:2}.pic{display:grid;align-items:end;grid-template-columns:1fr 1fr;background:linear-gradient(#1a1210,#1a1210) bottom/100% 8px no-repeat}.hero svg{display:block;width:100%;height:auto}.lab{font-size:21px}.lab .n{font-size:15px}
+@media(max-width:900px){.info{min-height:136px}.lab{font-size:23px}.lab .n{font-size:20px}}
+@media(max-width:600px){.pic{grid-template-columns:minmax(0,1fr)}.info{order:2;min-height:0}.info:not(:empty){padding-block:12px 4px}nav a:first-child{width:100%}nav{gap:0 20px}}
+</style>
+<div class="top"><nav aria-label="Main"><a href="#home">ADAS Unscripted</a><a href="#articles">Articles</a><a href="#podcast">Podcast</a><a href="#sites">More sites</a><a href="#about">About</a></nav></div>
+
+<main id="homeview">
+<section class="hero" id="home">
+<div class="hg"><div class="hw"><h1>Where the industry comes to think out loud.</h1><p>An independent platform for the leaders, innovators and investors exploring the forces reshaping the business of ADAS repair. A new article and audio episode every Monday.</p></div>
+<div class="pic"><div class="scan"><div class="info" id="info" aria-live="polite"></div>
+<svg class="car" id="car" viewBox="0 156 600 224" role="group" aria-label="See-through line drawing of a sedan with seven sensors to choose from">
+<path d="M0 330H600V380H0z" fill="#1a1210"/><path d="M0 355H600" stroke="#fff" stroke-width="4" stroke-dasharray="46 34" opacity=".7"/>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 296C18 284 18 262 24 244C28 232 36 226 44 222L92 214C130 200 160 184 205 179C250 174 290 178 318 190C345 202 366 216 388 228C430 232 470 242 492 258C504 268 508 282 506 298L500 308L455 308A45 45 0 0 0 365 308L157 310A45 45 0 0 0 67 308L30 306Z" fill="#8f1507" fill-opacity=".55" stroke-width="3"/>
+<path d="M25 251C120 240 260 244 372 245M25 257C120 247 260 251 372 252M24 262C120 254 260 257 372 258M24 267C120 261 260 264 372 265M24 273C120 267 260 270 372 271M24 278C120 274 260 277 372 278M25 283C120 281 260 283 372 284M25 289C120 288 260 290 372 291" stroke-width=".8" opacity=".38"/><path d="M176 194l-10 15M190 190l-16 24M206 188l-20 30M222 187l-22 33M262 187l-22 33M280 189l-20 30M298 193l-16 24M316 201l-11 16" stroke-width=".9" opacity=".45"/>
+<g stroke-width="1.1" opacity=".85"><path d="M186 212c-6-7 2-13 9-8l19 52c3 8 20 8 38 4l4 11-46 6c-9 1-13-4-15-11zM183 201c-5-10 8-14 11-5l2 6M191 214l18 50M197 210l17 46M190 224l12-4M194 236l12-4M198 248l12-4M218 262l3 11M232 261l3 10M244 259l3 10"/><path d="M272 212c-6-7 2-13 9-8l19 52c3 8 20 8 38 4l4 11-46 6c-9 1-13-4-15-11zM269 201c-5-10 8-14 11-5l2 6M277 214l18 50M283 210l17 46M276 224l12-4M280 236l12-4M284 248l12-4M304 262l3 11M318 261l3 10M330 259l3 10"/><path d="M160 288H356V301H160zM166 290v9M175 290v9M184 290v9M193 290v9M202 290v9M211 290v9M220 290v9M229 290v9M238 290v9M247 290v9M256 290v9M265 290v9M274 290v9M283 290v9M292 290v9M301 290v9M310 290v9M319 290v9M328 290v9M337 290v9M346 290v9"/><path d="M345 222C350 238 362 246 388 247M348 230l22 5M352 238l24 2M356 251L380 264"/><ellipse cx="341" cy="238" rx="5" ry="17" transform="rotate(-24 341 238)"/><path d="M392 240h34v11h-34zM396 243h8v5h-8zM409 243h13M409 247h13M430 240c10 1 18 5 24 9"/><path d="M480 258h9v40h-9zM480 262h9M480 266h9M480 270h9M480 274h9M480 278h9M480 282h9M480 286h9M480 290h9M480 294h9"/><path d="M404 240l12 3-12 3 12 3-12 3 12 3M410 234v6M106 240l12 3-12 3 12 3-12 3 12 3M112 234v6"/><path d="M60 232C74 226 90 224 106 226L104 244H66zM70 236h30M157 282C130 272 90 272 70 262"/></g>
+<g stroke-width="1.8"><path d="M112 218C146 200 174 190 208 186C250 182 286 185 312 197C334 207 352 218 366 228C280 226 190 222 112 218Z"/><path d="M234 184L230 223M243 184L241 223M150 200L166 221M157 197L173 221"/><path d="M26 246C120 232 260 238 390 240C440 243 480 254 502 270"/><path d="M235 223C234 260 238 288 246 308M366 228C371 250 366 284 354 308M168 221C160 240 162 258 174 272C170 290 164 300 160 309"/><path d="M160 304L362 303M176 284C240 277 312 277 356 284"/></g>
+<g stroke-width="1.4"><path d="M186 243h26q3 3 0 6h-26q-3-3 0-6zM258 244h26q3 3 0 6h-26q-3-3 0-6z"/><path d="M350 222C339 216 338 208 349 208C358 209 361 215 359 223Z"/><path d="M388 231C430 235 464 244 490 260M392 226L372 217"/><path d="M458 247C476 251 490 258 499 269L470 264Z"/><circle cx="476" cy="257" r="3.4"/><circle cx="486" cy="262" r="2.8"/><path d="M24 245L56 239L52 251L22 256ZM29 247L50 243M28 251L49 247"/><path d="M44 222C54 230 59 242 60 258M20 280L58 278M24 292L62 292M30 299h30"/><path d="M462 288L506 288M464 296L504 298M494 274l13 1M495 279l12 1M468 292h12"/><path d="M196 180L188 171L206 179M214 178C250 174 288 177 314 188"/><path d="M61 300A51 51 0 0 1 163 300M359 300A51 51 0 0 1 461 300"/></g>
+<circle cx="112" cy="293" r="37" fill="#1a1210" stroke-width="2.6"/><path d="M146.0 293.0L149.0 293.0M145.6 298.3L148.5 298.8M144.3 303.5L147.2 304.4M142.3 308.4L145.0 309.8M139.5 313.0L141.9 314.7M136.0 317.0L138.2 319.2M132.0 320.5L133.7 322.9M127.4 323.3L128.8 326.0M122.5 325.3L123.4 328.2M117.3 326.6L117.8 329.5M112.0 327.0L112.0 330.0M106.7 326.6L106.2 329.5M101.5 325.3L100.6 328.2M96.6 323.3L95.2 326.0M92.0 320.5L90.3 322.9M88.0 317.0L85.8 319.2M84.5 313.0L82.1 314.7M81.7 308.4L79.0 309.8M79.7 303.5L76.8 304.4M78.4 298.3L75.5 298.8M78.0 293.0L75.0 293.0M78.4 287.7L75.5 287.2M79.7 282.5L76.8 281.6M81.7 277.6L79.0 276.2M84.5 273.0L82.1 271.3M88.0 269.0L85.8 266.8M92.0 265.5L90.3 263.1M96.6 262.7L95.2 260.0M101.5 260.7L100.6 257.8M106.7 259.4L106.2 256.5M112.0 259.0L112.0 256.0M117.3 259.4L117.8 256.5M122.5 260.7L123.4 257.8M127.4 262.7L128.8 260.0M132.0 265.5L133.7 263.1M136.0 269.0L138.2 266.8M139.5 273.0L141.9 271.3M142.3 277.6L145.0 276.2M144.3 282.5L147.2 281.6M145.6 287.7L148.5 287.2" stroke-width="1"/><circle cx="112" cy="293" r="29" stroke-width="2"/><circle cx="112" cy="293" r="26" stroke-width=".9"/><circle cx="112" cy="293" r="18" stroke-width=".9" stroke-dasharray="2 2" opacity=".8"/><path d="M108.2 286.0L104.3 268.2M111.0 285.1L109.4 267.1M113.0 285.1L114.6 267.1M115.8 286.0L119.7 268.2M117.5 287.2L133.2 278.0M119.3 289.6L135.8 282.5M119.8 291.5L137.4 287.5M119.9 294.5L138.0 292.6M119.2 296.4L132.8 308.6M117.4 298.9L129.3 312.4M115.9 300.0L125.1 315.5M113.0 300.9L120.4 317.6M111.0 300.9L103.6 317.6M108.1 300.0L98.9 315.5M106.6 298.9L94.7 312.4M104.8 296.4L91.2 308.6M104.1 294.5L86.0 292.6M104.2 291.5L86.6 287.5M104.7 289.6L88.2 282.5M106.5 287.2L90.8 278.0" stroke-width="1.5"/><path d="M95 286a18 18 0 0 1 7-9l4 6a11 11 0 0 0-4 5z" fill="#c4200e" stroke-width="1"/><circle cx="112" cy="293" r="8" stroke-width="1.4"/><g fill="#fff" stroke="none"><circle cx="117.0" cy="293.0" r="1"/><circle cx="113.5" cy="297.8" r="1"/><circle cx="108.0" cy="295.9" r="1"/><circle cx="108.0" cy="290.1" r="1"/><circle cx="113.5" cy="288.2" r="1"/></g><circle cx="410" cy="293" r="37" fill="#1a1210" stroke-width="2.6"/><path d="M444.0 293.0L447.0 293.0M443.6 298.3L446.5 298.8M442.3 303.5L445.2 304.4M440.3 308.4L443.0 309.8M437.5 313.0L439.9 314.7M434.0 317.0L436.2 319.2M430.0 320.5L431.7 322.9M425.4 323.3L426.8 326.0M420.5 325.3L421.4 328.2M415.3 326.6L415.8 329.5M410.0 327.0L410.0 330.0M404.7 326.6L404.2 329.5M399.5 325.3L398.6 328.2M394.6 323.3L393.2 326.0M390.0 320.5L388.3 322.9M386.0 317.0L383.8 319.2M382.5 313.0L380.1 314.7M379.7 308.4L377.0 309.8M377.7 303.5L374.8 304.4M376.4 298.3L373.5 298.8M376.0 293.0L373.0 293.0M376.4 287.7L373.5 287.2M377.7 282.5L374.8 281.6M379.7 277.6L377.0 276.2M382.5 273.0L380.1 271.3M386.0 269.0L383.8 266.8M390.0 265.5L388.3 263.1M394.6 262.7L393.2 260.0M399.5 260.7L398.6 257.8M404.7 259.4L404.2 256.5M410.0 259.0L410.0 256.0M415.3 259.4L415.8 256.5M420.5 260.7L421.4 257.8M425.4 262.7L426.8 260.0M430.0 265.5L431.7 263.1M434.0 269.0L436.2 266.8M437.5 273.0L439.9 271.3M440.3 277.6L443.0 276.2M442.3 282.5L445.2 281.6M443.6 287.7L446.5 287.2" stroke-width="1"/><circle cx="410" cy="293" r="29" stroke-width="2"/><circle cx="410" cy="293" r="26" stroke-width=".9"/><circle cx="410" cy="293" r="18" stroke-width=".9" stroke-dasharray="2 2" opacity=".8"/><path d="M406.2 286.0L402.3 268.2M409.0 285.1L407.4 267.1M411.0 285.1L412.6 267.1M413.8 286.0L417.7 268.2M415.5 287.2L431.2 278.0M417.3 289.6L433.8 282.5M417.8 291.5L435.4 287.5M417.9 294.5L436.0 292.6M417.2 296.4L430.8 308.6M415.4 298.9L427.3 312.4M413.9 300.0L423.1 315.5M411.0 300.9L418.4 317.6M409.0 300.9L401.6 317.6M406.1 300.0L396.9 315.5M404.6 298.9L392.7 312.4M402.8 296.4L389.2 308.6M402.1 294.5L384.0 292.6M402.2 291.5L384.6 287.5M402.7 289.6L386.2 282.5M404.5 287.2L388.8 278.0" stroke-width="1.5"/><path d="M393 286a18 18 0 0 1 7-9l4 6a11 11 0 0 0-4 5z" fill="#c4200e" stroke-width="1"/><circle cx="410" cy="293" r="8" stroke-width="1.4"/><g fill="#fff" stroke="none"><circle cx="415.0" cy="293.0" r="1"/><circle cx="411.5" cy="297.8" r="1"/><circle cx="406.0" cy="295.9" r="1"/><circle cx="406.0" cy="290.1" r="1"/><circle cx="411.5" cy="288.2" r="1"/></g></g>
+<g id="sig" fill="none" stroke="#c9e9f3" stroke-width="4" stroke-linecap="round"></g><g class="hs" role="button" tabindex="0" data-i="0" aria-label="Front radar" aria-pressed="false"><circle cx="504" cy="280" r="16" fill="#fff" opacity="0"/><circle class="halo" cx="504" cy="280" r="12"/><circle class="d" cx="504" cy="280" r="6.5"/></g><g class="hs" role="button" tabindex="0" data-i="1" aria-label="Windshield camera" aria-pressed="false"><circle cx="330" cy="200" r="16" fill="#fff" opacity="0"/><circle class="halo" cx="330" cy="200" r="12"/><circle class="d" cx="330" cy="200" r="6.5"/></g><g class="hs" role="button" tabindex="0" data-i="2" aria-label="Mirror camera" aria-pressed="false"><circle cx="352" cy="216" r="16" fill="#fff" opacity="0"/><circle class="halo" cx="352" cy="216" r="12"/><circle class="d" cx="352" cy="216" r="6.5"/></g><g class="hs" role="button" tabindex="0" data-i="3" aria-label="Steering angle sensor" aria-pressed="false"><circle cx="357" cy="250" r="16" fill="#fff" opacity="0"/><circle class="halo" cx="357" cy="250" r="12"/><circle class="d" cx="357" cy="250" r="6.5"/></g><g class="hs" role="button" tabindex="0" data-i="4" aria-label="Wheel speed sensor" aria-pressed="false"><circle cx="410" cy="293" r="16" fill="#fff" opacity="0"/><circle class="halo" cx="410" cy="293" r="12"/><circle class="d" cx="410" cy="293" r="6.5"/></g><g class="hs" role="button" tabindex="0" data-i="5" aria-label="Blind spot radar" aria-pressed="false"><circle cx="34" cy="266" r="16" fill="#fff" opacity="0"/><circle class="halo" cx="34" cy="266" r="12"/><circle class="d" cx="34" cy="266" r="6.5"/></g><g class="hs" role="button" tabindex="0" data-i="6" aria-label="Rear camera" aria-pressed="false"><circle cx="52" cy="226" r="16" fill="#fff" opacity="0"/><circle class="halo" cx="52" cy="226" r="12"/><circle class="d" cx="52" cy="226" r="6.5"/></g>
+</svg></div><svg viewBox="600 0 600 380" role="img" aria-label="Market bars rise from left to right while the black portion, your share, shrinks">
+<defs><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.3" fill="#fff"/></pattern></defs>
+<path d="M598 330H1200V380H598z" fill="#1a1210"/><path d="M620 240h40v90h-40zM677 226h40v104h-40zM734 207h40v123h-40zM791 186h40v144h-40zM848 164h40v166h-40zM905 141h40v189h-40zM962 117h40v213h-40zM1019 92h40v238h-40zM1076 66h40v264h-40zM1133 40h40v290h-40z" fill="url(#dots)" stroke="#fff" stroke-width="2.5"/><path d="M620 252h40v82h-40zM677 259h40v75h-40zM734 267h40v67h-40zM791 274h40v60h-40zM848 282h40v52h-40zM905 289h40v45h-40zM962 296h40v38h-40zM1019 304h40v30h-40zM1076 311h40v23h-40zM1133 319h40v15h-40z" fill="#1a1210"/>
+<g class="lab" fill="#fff" font-family="Archivo,system-ui,sans-serif" font-weight="700"><text x="1040" y="50" text-anchor="end">The market: going up</text><text class="n" x="1040" y="76" text-anchor="end" font-weight="400">Illustration, not data</text><text x="620" y="363">Is your share of the market going down or up?</text></g>
+</svg></div></div>
+</section>
+
+<style>.feat{background:var(--ice)}.feat h2{font-size:clamp(32px,5vw,52px)}.hook{font:600 21px/1.4 "Source Serif 4",Georgia,serif}.row{display:flex;flex-wrap:wrap;gap:12px}</style>
+<section class="band feat"><div class="in two" id="feature"></div></section>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:4px;background:none;color:inherit;font:500 16px Archivo,sans-serif;cursor:pointer}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.posts{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}.posts li{border-bottom:1px solid var(--line)}
+.posts a{display:grid;grid-template-columns:92px minmax(0,1.1fr) minmax(0,1fr);gap:6px 28px;padding:20px 0;text-decoration:none}.posts a:hover h3{text-decoration:underline;color:var(--link)}.posts b{font-weight:700}.posts p{font:17px/1.45 "Source Serif 4",Georgia,serif}.posts .s{margin-top:6px;font-family:Archivo,sans-serif}
+@media(max-width:700px){.posts a{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="articles"><div class="in">
+<div class="two"><h2>The Great ADAS Shift: from outsourced services to repairer enablement</h2><p>One theme for the first quarter of 2027. Each article stands on its own. Together they cover the economics, the technology, the new competitors and where the money goes next.</p></div>
+<div class="chips" id="chips" role="group" aria-label="Filter articles by reader"></div>
+<ul class="posts" id="posts"></ul>
+</div></section>
+
+<section class="band" id="podcast" style="background:var(--red);color:#fff"><div class="in two">
+<h2>Prefer to listen? Every article has an audio episode.</h2>
+<div class="st"><p>Episodes run about six minutes, short enough for the drive between two shops. The player sits at the top of each article, so you can switch between reading and listening.</p><a class="btn" id="listen" href="#home">Go to the latest episode</a></div>
+</div></section>
+
+<style>.sites{display:grid;gap:0 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.sites>div{border-top:2px solid var(--ink);padding:18px 0 24px}</style>
+<section class="band" id="sites"><div class="in">
+<h2>Go deeper on our other sites</h2>
+<div class="sites">
+<div class="st"><h3>LearnADAS</h3><p>The learning hub: manufacturer position statements, scan and calibration basics, and interactive tools for people who want the how, not only the why.</p><a class="btn" href="https://learnadas.com">Visit LearnADAS.com</a></div>
+<div class="st"><h3>ADAS DIY</h3><p>For shops weighing whether to bring calibration in-house: the profit math, the team, the equipment and the effect on what the company is worth.</p><a class="btn" href="https://adasdiy.com">Open the calculator</a></div>
+</div></div></section>
+
+<section class="band" id="about" style="background:var(--ice)"><div class="in two">
+<div class="st"><h2>Independent, and open about our interests</h2><p>ADAS Unscripted is written for people who own, run, supply or invest in ADAS businesses. It covers strategy and economics, not repair procedures.</p>
+<h3>Tim Bates, founder and host</h3><p>Tim has spent a decade in ADAS calibration, on top of a career starting and running technology companies. He began as a software engineer, has helped raise more than $50 million in early-stage venture funding, and has been a mentor and board member at the nonprofit MESA for nine years. He holds an MBA from the University of St. Thomas and a mathematics degree from St. Olaf College.</p></div>
+<div class="st"><h3>What we disclose</h3><p>Tim is a shareholder in Smart Express, Inc., an ADAS calibration company, and has served in its leadership. He also advises companies and investors. When an article touches a company he has a commercial relationship with, the article will say so.</p>
+<h3>What we keep private</h3><p>Conversations held in confidence stay that way. They are not published, quoted or hinted at without permission.</p>
+<h3>What this isn't</h3><p>Articles are opinion and analysis. They are not investment, legal or financial advice.</p></div>
+</div></section>
+</main>
+
+<style>
+.art{max-width:760px;margin:auto;display:grid;gap:22px}.art h1{font-size:clamp(34px,5.4vw,52px)}.body{font:19px/1.65 "Source Serif 4",Georgia,serif;display:grid;gap:18px}.body h2{font:800 27px/1.15 Archivo,sans-serif;margin-top:18px}.body ul{margin:0;padding-left:24px;display:grid;gap:8px}.body table{border-collapse:collapse;width:100%;font:16px/1.35 Archivo,sans-serif;font-variant-numeric:tabular-nums}.body th,.body td{text-align:right;padding:10px 0 10px 12px;border-bottom:1px solid var(--line);vertical-align:bottom}@media(max-width:600px){.body table{font-size:13px}.body th,.body td{padding-left:6px}}.body th:first-child,.body td:first-child{text-align:left;padding-left:0}.body th{border-bottom:2px solid var(--ink)}.body td:last-child{font-weight:700}.fine{font:14.5px/1.5 Archivo,sans-serif;color:var(--mute);border-top:1px solid var(--line);padding-top:16px}
+.aud{background:var(--ice);padding:18px 20px;display:grid;gap:10px;border-radius:4px}audio{width:100%}.todo{border:2px dashed var(--mute);padding:18px 20px;border-radius:4px;display:grid;gap:6px}
+.pn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;border-top:2px solid var(--ink);padding-top:18px}.pn a{display:grid;gap:4px;font-weight:700}
+</style>
+<main id="artview" class="band" hidden><article class="art" id="art"></article></main>
+
+<footer class="band" style="background:#1a1210;color:#f7efec;padding-block:36px"><div class="in two"><p><b>ADAS Unscripted™</b><br>Where the industry comes to think out loud.</p><p>© 2027 ADAS Unscripted. Company names belong to their owners, and mentioning them doesn't imply endorsement.</p></div></footer>
+
+<script>
+{
+/* ---------- YOUR ARTICLES ----------
+   To publish one, fill in two things on its entry:
+     body:  the article text between backticks. Leave a blank line between paragraphs. Start a subheading with ##,
+            a bullet with -, a table row with | and small print with ~
+     audio: the name of the MP3 file placed beside this page, such as 'episode-01.mp3'
+*/
+const O='Shop owners',S='Service companies',T='Technology',I='Investors';
+const posts=[
+{id:'honey-i-shrunk-the-adas-service-company',date:'2026-12-28',title:'Honey, I Shrunk the ADAS Service Company',hook:'A growing market. A changing business model. A very interesting 2027.',sum:'The year-end strategic review: why the market can expand while the companies serving it get smaller.',tags:[O,S,T,I],series:'Year-End ADAS Strategic Review | December 2026',body:`There's a six-figure profit opportunity hiding inside thousands of collision shops.
+
+Unfortunately, some ADAS service companies are currently calling it revenue.
+
+In 2026, the technology needed to bring much of that work in-house became increasingly accessible.
+
+The implications for 2027?
+
+Collision shop owners should get out their calculators. ADAS service companies should get out their strategy books. Private equity firms might want to get out their erasers.
+
+The ADAS market isn't shrinking. The distance between the customer and the money is.
+
+Happy New Year!
+
+## Two Weddings and a Business Model's Funeral?
+
+Perhaps a little premature on the funeral. But somebody should check the patient's pulse.
+
+The consolidation of Opus/Repairify and AirPro/Revv, followed by their SEMA announcements, revealed remarkably similar strategies.
+
+Both are assembling repair intelligence, diagnostic tools, calibration equipment, remote expertise, documentation and reimbursement support.
+
+Opus reports ADAS MAP adoption in more than 13,000 collision shops. AirPro/Revv reports processing more than a million vehicles annually.
+
+But don't mistake this for a two-horse race. Bosch, Snap-on, Autel and ALL CLEAR are approaching the opportunity from different directions.
+
+Yesterday's equipment supplier could become tomorrow's service competitor.
+
+Traditional service companies get paid for performing the work. Emerging technology companies can get paid for helping somebody else perform it.
+
+An important distinction if you're writing checks for a fleet of vans.
+
+## You Don't Have to Buy the Whole Elephant
+
+What makes this convergence disruptive is that collision shops no longer need to acquire every capability at once.
+
+The DIY proposition used to sound something like this:
+
+Buy expensive equipment. Find a technician. Find enough space. Figure out the OEM requirements. Hope you get paid.
+
+Other than that, it's easy.
+
+Today, shops can start with scanning and inspection, add selected calibrations, leverage remote expertise and outsource the exceptions.
+
+Eat the elephant one bite at a time.
+
+Unfortunately, if you're an outsourced ADAS provider, you might be the elephant.
+
+And your customers don't have to eat the whole elephant to take a significant bite out of your revenue.
+
+## Congratulations! You Kept the Customer and Lost Half the Business
+
+Imagine a customer generating $400,000 annually in outsourced ADAS work. The shop brings 40% internally.
+
+The customer still loves you. Still calls you. Still appears on your active customer list.
+
+You've just lost $160,000 in annual revenue.
+
+Worse, the customer may have kept the profitable, repeatable work and left you with the technical headaches.
+
+Multiply that across your ten largest customers.
+
+You could have an excellent customer retention report and a terrible conversation with your banker.
+
+Procedure retention may become more important than customer retention.
+
+Before blaming your customers, perhaps you should look at the numbers they're looking at.
+
+## There's Money Hiding in the Body Shop
+
+Assume every vehicle is scanned and inspected for ADAS issues; 65% require calibrations, and the shop uses today's technologies to perform 90% of the revenue-producing work internally. (Note that if they use a service for work they don’t do, they may still be able to capture some income from the sublet.)
+
+For a shop repairing 70 vehicles monthly, that's about $436,000 a year in ADAS revenue. A sublet that pays you 35% leaves about $153,000 a year in profit. Do the work yourself and it's about $271,000. That's $118,000 in extra profit because you do it yourself.
+
+| Monthly repairs | Total ADAS revenue | Profit if you use a sublet | Profit if you do it yourself | Extra profit because you do it yourself
+| 50 | $312,000 | $109,000 | $154,000 | $45,000
+| 70 | $436,000 | $153,000 | $271,000 | $118,000
+| 100 | $623,000 | $218,000 | $360,000 | $142,000
+| 150 | $935,000 | $327,000 | $652,000 | $325,000
+| 200 | $1,246,000 | $436,000 | $858,000 | $422,000
+
+[Run your own shop's numbers at ADASDIY.com](https://adasdiy.com)
+
+No new advertising. No additional DRP relationships. No need to encourage motorists to become less attentive drivers.
+
+Same customers. Same cars. More money.
+
+At an illustrative five-times EBITDA multiple, every additional $100,000 in sustainable EBITDA could represent $500,000 in enterprise value.
+
+Of course, just when everyone starts getting excited about making more money, somebody shows up to discuss reimbursement.
+
+## The Insurance Company Has Entered the Chat
+
+Late 2026 brought reports of Allstate and National General limiting certain calibration payments using pricing associated with Kinetic. A nationwide policy remains unconfirmed.
+
+For our 100-car shop, a hypothetical 10% reduction in the ADAS revenue it collects represents about $62,000 annually.
+
+And here we were arguing about a $4,800 software subscription.
+
+But there's another side to this equation.
+
+Over the next five years, increasingly sophisticated ADAS-equipped vehicles will populate collision shops. More sensors, more systems, more diagnostic requirements and potentially more calibrations.
+
+Insurers may squeeze individual procedure prices while the number of required procedures per vehicle grows.
+
+A shop repairing 100 vehicles monthly in 2031 could generate considerably more ADAS revenue without repairing a single additional vehicle.
+
+Sometimes growth comes from finding new customers. Sometimes it comes from the customers who simply keep showing up.
+
+That growing technical complexity also creates opportunities for service companies willing to rethink their business models.
+
+## Meanwhile, Outside the Body Shop...
+
+Should ADAS service companies start selling their vans and updating their résumés?
+
+Not quite.
+
+The need for ADAS repair is still growing. You just need to rethink how and where you farm it.
+
+For years, collision repair has been your cash crop. You've planted seeds, cultivated relationships and enjoyed a pretty good harvest.
+
+But now some of your biggest customers are learning to grow their own.
+
+Fortunately, there's plenty of uncultivated ground.
+
+Mechanical shops, tire dealers, alignment centers and glass companies represent the next acreage.
+
+Cars don't need to hit something to require calibrations.
+
+Many of these businesses lack suitable space, equipment and expertise, creating opportunities for mobile providers, calibration centers and remote specialists.
+
+Even within collision repair, there's an opportunity to sell the seeds, tools and expertise rather than simply harvest the crop.
+
+The problem isn't a shortage of fertile ground. It's that everyone keeps plowing the same field.
+
+## 2027: The Year of ADAS Enablement?
+
+The first generation of ADAS service companies made money because collision shops didn't know how to perform the work.
+
+The next generation may make money by teaching them how.
+
+Outsourced services aren't disappearing. But how, where and by whom those services are delivered is changing.
+
+The ADAS market can continue growing while individual ADAS service companies shrink.
+
+That's the paradox everyone needs to understand heading into 2027.
+
+The opportunity isn't disappearing. It's changing hands.
+
+And for those entering 2027 with yesterday's business model?
+
+Objects in the mirror may be closer than they appear.
+
+Buckle up.
+
+~ Financial projections are illustrative, assuming 100% scanning and inspection, 65% calibration incidence, average ADAS billing of $577 per vehicle, 90% of billing collected, 90% of the work done in-house and a 35% sublet share paid on all ADAS work. Do-it-yourself profit is after technicians (one for every 75 vehicles monthly), equipment, software, training and insurance, and includes the sublet share on the 10% still sent out. Actual profitability will vary. Five-year growth expectations are directional. Company-reported figures and industry developments have not been independently verified for this article.
+
+Coming next: [The 2027 ADAS Action Plan](#hope-is-not-an-adas-business-strategy) — How collision shops, service companies, technology providers and investors can capitalize on a market in transition.`,audio:''},
+{id:'hope-is-not-an-adas-business-strategy',date:'2027-01-04',title:'2027: Hope Is Not an ADAS Business Strategy',hook:'Four industry players. Four action plans. One rapidly changing market.',sum:'What collision shops, service companies, technology providers and investors should each do this year.',tags:[O,S,T,I],series:'ADAS Strategic Review | The 2027 Action Plan',body:``,audio:''},
+{id:'profit-center-you-dont-operate',date:'2027-01-11',title:"Congratulations! You Own a Profit Center You Don't Operate",hook:"Why spend money finding new customers when you're exporting profits from the ones you already have?",sum:'In-house economics for shops repairing 50 to 200 vehicles a month: outsourced, hybrid and DIY compared on profit, payback and enterprise value.',tags:[O,I],body:``,audio:''},
+{id:'lose-a-million-without-losing-a-customer',date:'2027-01-18',title:'How to Lose a Million Dollars Without Losing a Customer',hook:'Your customer retention report looks wonderful. Your income statement would like a second opinion.',sum:'Keeping customers is not keeping procedures. How partial DIY among the largest accounts erodes revenue, margin and cash flow.',tags:[S,I],body:``,audio:''},
+{id:'adas-equipment-museum',date:'2027-01-25',title:'The ADAS Equipment Museum',hook:"Buying a calibration system doesn't make you an ADAS department any more than buying a piano makes you a musician.",sum:'What a shop really needs: equipment, software, remote expertise, manufacturer access, training and documentation.',tags:[O,T],body:``,audio:''},
+{id:'nowhere-to-calibrate',date:'2027-02-01',title:'All Dressed Up and Nowhere to Calibrate',hook:'A fully equipped van without a customer is just a very expensive recreational vehicle.',sum:'The future of embedded technicians, mobile services, calibration centers and hybrids, and what it costs to redeploy them.',tags:[S,I],body:``,audio:''},
+{id:'cars-dont-have-to-hit-something',date:'2027-02-08',title:"Cars Don't Have to Hit Something",hook:"While everyone is fighting over the collision repair pie, somebody forgot there's another bakery.",sum:"Mechanical repair, tires, alignment, glass and dealer service: underserved markets where insurance isn't the main payer.",tags:[S,T,I],body:``,audio:''},
+{id:'everybody-wants-to-be-everybody-else',date:'2027-02-15',title:'Everybody Wants to Be Everybody Else',hook:'It used to be easy to identify your competitors. Now you might find them on your accounts payable report.',sum:'Opus/Repairify, AirPro/Revv, Bosch, Snap-on, Autel, ALL CLEAR and new platforms: competitor, partner, supplier or replacement?',tags:[S,T,I],body:``,audio:''},
+{id:'insurance-company-ate-my-margin',date:'2027-02-22',title:'The Insurance Company Ate My Margin',hook:'Just when you figured out how to make money, somebody decided you were making too much.',sum:'Protecting profit when procedure prices are squeezed, documentation demands rise and volume keeps growing.',tags:[O,S],body:``,audio:''},
+{id:'coworker-doesnt-need-a-van',date:'2027-03-01',title:"The Technician's New Coworker Doesn't Need a Van",hook:'Your next employee might work twenty-four hours a day and never request a company vehicle.',sum:'How AI could change diagnostics, procedure identification, support, training, scheduling, finance and customer acquisition.',tags:[O,S,T],body:``,audio:''},
+{id:'dear-private-equity',date:'2027-03-08',title:"Dear Private Equity: Yesterday's EBITDA Is Not a Business Plan",hook:"Before buying the golden goose, you might want to find out who's buying the eggs next year.",sum:'A forward-looking valuation framework: revenue durability, customer concentration, DIY displacement and technology that scales.',tags:[I,S],body:``,audio:''},
+{id:'who-moved-my-calibration',date:'2027-03-15',title:'Who Moved My Calibration? The ADAS Industry in 2031',hook:"The future is coming whether you've budgeted for it or not.",sum:'The next five years: emerging business models, likely winners and losers, and where revenue and profit move.',tags:[O,S,T,I],body:``,audio:''},
+{id:'start-selling-independence',date:'2027-03-22',title:'Stop Selling Calibrations. Start Selling Independence.',hook:'The best service company may be the one that teaches its customers to need it less.',sum:'A blueprint for turning a traditional ADAS service company into a repairer enablement company.',tags:[S,T],body:``,audio:''},
+{id:'well-that-was-an-interesting-quarter',date:'2027-03-29',title:'Well, That Was an Interesting Quarter!',hook:'We made predictions in January. Time to check them.',sum:'A first-quarter review of what really happened against what we expected.',tags:[O,S,T,I],body:``,audio:''}
+];
+/* ---------- END OF ARTICLES ---------- */
+
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const day=(d,y)=>new Date(d+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric',...(y&&{year:'numeric'})});
+const now=new Date(),today=[now.getFullYear(),now.getMonth()+1,now.getDate()].map(n=>String(n).padStart(2,'0')).join('-'),has=p=>p.body.trim()!=='',live=p=>has(p)&&p.date<=today,first=[...posts].reverse().find(live)||posts[0];
+$('listen').href='#'+first.id;
+$('feature').innerHTML=`<div class="st"><p><b>${live(first)?'Latest article':'First in the series'}</b>, ${day(first.date,1)}</p><h2>${esc(first.title)}</h2></div><div class="st" style="align-content:end"><p class="hook">${esc(first.hook)}</p><p>${esc(first.sum)}</p><div class="row"><a class="btn f" href="#${first.id}">Read or listen</a><a class="btn" href="#articles">See the full series</a></div></div>`;
+let who='Everyone';
+const list=()=>{
+  $('chips').innerHTML=['Everyone',O,S,T,I].map(t=>`<button type="button" data-t="${t}" aria-pressed="${t===who}">${t}</button>`).join('');
+  $('posts').innerHTML=posts.filter(p=>who==='Everyone'||p.tags.includes(who)).map(p=>`<li><a href="#${p.id}"><b>${day(p.date)}</b><div><h3>${esc(p.title)}</h3><p class="s">${p.tags.length===4?'For everyone':'For '+p.tags.join(', ').toLowerCase()}</p></div><p>${esc(p.hook)}</p></a></li>`).join('');
+};
+$('chips').addEventListener('click',e=>{const t=e.target.dataset.t;if(t){who=t;list();$('chips').querySelector('[aria-pressed=true]').focus()}});
+const line=x=>esc(x).replace(/\[([^\]]+)\]\((#[\w-]+|https:\/\/[\w.\/#-]+)\)/g,'<a href="$2">$1</a>');
+const text=b=>b.trim().split(/\n\s*\n/).map(x=>{
+  const c=x[0],rows=()=>x.split('\n').map(r=>r.replace(/^[-|~]\s*/,''));
+  if(x.startsWith('##'))return `<h2>${line(x.replace(/^#+\s*/,''))}</h2>`;
+  if(x.startsWith('- '))return `<ul>${rows().map(r=>`<li>${line(r)}</li>`).join('')}</ul>`;
+  if(c==='|')return `<table>${rows().map((r,n)=>`<tr>${r.split('|').map(d=>n?`<td>${line(d.trim())}</td>`:`<th scope="col">${line(d.trim())}</th>`).join('')}</tr>`).join('')}</table>`;
+  if(c==='~')return `<p class="fine">${line(x.slice(1).trim())}</p>`;
+  return `<p>${line(x)}</p>`}).join('');
+const show=()=>{
+  const h=location.hash.slice(1),n=posts.findIndex(p=>p.id===h),p=posts[n];
+  $('homeview').hidden=!!p;$('artview').hidden=!p;
+  document.title=p?p.title+' | ADAS Unscripted':'ADAS Unscripted';
+  if(!p){const el=h&&$(h);if(el)el.scrollIntoView();return}
+  const a=posts[n-1],b=posts[n+1];
+  $('art').innerHTML=`<p><a href="#articles">All articles</a></p><h1>${esc(p.title)}</h1><p class="hook">${esc(p.hook)}</p><p class="s">By Tim Bates, ${day(p.date,1)}${p.series?`<br>${esc(p.series)}`:''}<br>Disclosure: Tim is a shareholder in an ADAS service company. <a href="#about">What we disclose</a></p>
+  <div class="aud"><b>Listen to this article</b>${p.audio?`<audio controls preload="none" src="${esc(p.audio)}"></audio>`:`<p>The episode will play here once its audio is posted.</p>`}</div>
+  <div class="body">${has(p)?text(p.body):`<p>${esc(p.sum)}</p><p><b>This article comes out ${day(p.date,1)}.</b></p>`}</div>
+  <div class="pn">${a?`<a href="#${a.id}"><span class="s">Previous</span>${esc(a.title)}</a>`:''}${b?`<a href="#${b.id}"><span class="s">Next, ${day(b.date)}</span>${esc(b.title)}</a>`:''}</div>`;
+  scrollTo({top:0,behavior:'instant'});
+};
+list();addEventListener('hashchange',show);show();
+}
+</script>
+<script>
+{
+const sens=[
+['Front radar',504,280,0,'Measures the distance to the car ahead. A routine bumper job can now include a calibration. Who gets paid for it?'],
+['Windshield camera',330,200,0,'Reads lanes, signs and traffic. A new windshield often means a calibration, which puts glass shops in the ADAS business.'],
+['Mirror camera',352,216,null,'Feeds the surround view on many cars. A small mirror repair can turn into a calibration that is easy to miss, and to leave off the bill.'],
+['Steering angle sensor',357,250,null,'Tells the car where it is being steered. An alignment often calls for a reset, so tire and alignment shops are in this market too.'],
+['Wheel speed sensor',410,293,null,'Feeds braking and stability control. Brake and hub work can disturb it, so mechanical shops see ADAS work without any collision.'],
+['Blind spot radar',34,266,180,'Watches the lanes beside and behind. It often sits behind the rear bumper, where a light hit or a repaint can matter.'],
+['Rear camera',52,226,180,'Shows what is behind the car. Trunk and rear body work can affect its aim, and somebody has to check it.']];
+const $=i=>document.getElementById(i),car=$('car'),hs=[...car.querySelectorAll('.hs')];
+const waves=i=>{
+  const [,x,y,a]=sens[i],c=Math.cos(.6),q=Math.sin(.6);
+  $('sig').innerHTML=a===null?[20,30,40].map((r,k)=>`<circle cx="${x}" cy="${y}" r="${r}" opacity="${1-k*.28}"/>`).join(''):`<g transform="rotate(${a} ${x} ${y})">${(a?[20,30]:[24,42,60,80]).map((r,k)=>`<path d="M${x+r*c} ${y-r*q}A${r} ${r} 0 0 1 ${x+r*c} ${y+r*q}" opacity="${1-k*.18}"/>`).join('')}</g>`;
+};
+let on=-1;
+const pick=i=>{
+  on=i===on?-1:i;hs.forEach((h,k)=>h.setAttribute('aria-pressed',k===on));
+  $('info').innerHTML=on<0?'':`<h2>${sens[on][0]}</h2><p>${sens[on][4]}</p><p class="tap">General example. Vehicles vary.</p>`;
+  waves(on<0?0:on);
+};
+car.addEventListener('click',e=>{
+  const m=car.getScreenCTM().inverse(),p=new DOMPoint(e.clientX,e.clientY).matrixTransform(m);
+  let b=-1,d=60;sens.forEach((s,i)=>{const v=Math.hypot(s[1]-p.x,s[2]-p.y);if(v<d){d=v;b=i}});if(b>=0)pick(b)});
+hs.forEach((h,i)=>h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(i)}}));
+waves(0);
+}
+</script>
+</body>
+</html>
